@@ -1,10 +1,12 @@
-import React from "react";
+import React, { useContext } from "react";
 import New_componets from "./componets1";
-function New_button({counter}){
+import { countercontext } from "./createcontext";
+function New_button(){
+    const count=useContext(countercontext)
     return(
         <div>
-            <New_componets counter={counter}/>
-            <button>this is button  has the value= {counter}</button>
+            <New_componets />
+            <button>this is button  has the value= {count}</button>
         </div>
     )
 }
